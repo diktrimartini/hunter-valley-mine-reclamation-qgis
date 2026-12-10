@@ -2,7 +2,7 @@ Penilaian Reklamasi Pascatambang & Pemulihan Vegetasi (2020-2026)
 
 Lokasi Studi: Komplek Pertambangan Batu Bara Mt Arthur & Maxwell, Hunter Valley, NSQ, Australia
 Perangkat Lunak & Data: QGIS 3.44 | Copernicus Sentinel-2 L2A | OpenStreetMap
-![NDVI Map](Hunter_Valley_Reclamation.jpeg)
+![NDVI Map](Hunter Valley Reclamation.jpeg)
 
 1. Ringkasan Proyek
    Proyek analiss spasial ini dibuat untuk mengetahui perubahan tutupan lahan multi-waktu-khususnya perbandingan antara perluasan area bukaan tambang aktif dengan keberhasilan pemulihan vegetasi pasca tambang, pada kompleks pertambangan batubara seluas area yang di analisis yaitu 9.321,78 Hektar yang berada di wilayah Hunter Valley, New South Wales, Australia selama periode pengamatan 6 tahun (September 2020 hingga September 2026).
