@@ -1,0 +1,18 @@
+Penilaian Reklamasi Pascatambang & Pemulihan Vegetasi (2020-2026)
+
+Lokasi Studi: Komplek Pertambangan Batu Bara Mt Arthur & Maxwell, Hunter Valley, NSQ, Australia
+Perangkat Lunak & Data: QGIS 3.44 | Copernicus Sentinel-2 L2A | OpenStreetMap
+
+1. Ringkasan Proyek
+   Proyek analiss spasial ini dibuat untuk mengetahui perubahan tutupan lahan multi-waktu-khususnya perbandingan antara perluasan area bukaan tambang aktif dengan keberhasilan pemulihan vegetasi pasca tambang, pada kompleks pertambangan batubara seluas area yang di analisis yaitu 9.321,78 Hektar yang berada di wilayah Hunter Valley, New South Wales, Australia selama periode pengamatan 6 tahun (September 2020 hingga September 2026).
+
+2. Sumber Data & Sistem Koordinate
+   * Citra Satelit: Sentinel-2 Level-2A (Surface Reflectance, resolusi spasial 10 meter) yang diakuisisi pada tanggal 16 September 2020 dan 20 September 2026 (tutupan awan <10%) melalui Copernicus Data Space Ecosystem.
+   * Peta Dasar: OpenStreetMap (OSM)
+   * Sistem Referensi Koordinat (CRS): WGS 84 / UTM Zone 56S (EPSG:32756).
+
+3. Metodologi & Alur Kerja GIS
+   1. Pra-pemrosesan & Esktraksi Are Studi (AOI): Membuat garis batas area yang akan menjadi area yang akan di anaisis di komplek pertambaangan beserta zona penyangga yang ada disekitarnya (AOI_Study_Boundary) serta memotong pita spektral (Clip) pada Band 4 Red dan Band 8 NIR di tahun 2020 dan 2026.
+   2. Perhitungan Indeks Vegetasi (NDVI): Menghitung nlai Normalized Difference Vegetation Index (NDVI) di tahun 2020 dan 2026 menggunakan Raster Calculator di QGIS.
+   3.     
+5. Hasil Kuantitatif & Kesimpulan Utama
