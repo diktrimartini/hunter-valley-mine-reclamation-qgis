@@ -15,21 +15,19 @@ Perangkat Lunak & Data: **QGIS 3.44** | Copernicus Sentinel-2 L2A | OpenStreetMa
 ## 3. Metodologi & Alur Kerja GIS
    ### 1. Pra-pemrosesan & Esktraksi Are Studi (AOI)
    Membuat garis batas area yang akan menjadi area yang akan di anaisis di komplek pertambaangan beserta zona penyangga yang ada disekitarnya (AOI_Study_Boundary) serta memotong pita spektral (Clip) pada Band 4 Red dan Band 8 NIR di tahun 2020 dan 2026.
-   ### 2. Perhitungan Indeks Vegetasi (NDVI)###
+   ### 2. Perhitungan Indeks Vegetasi (NDVI)
    Menghitung nlai Normalized Difference Vegetation Index (NDVI) di tahun 2020 dan 2026 menggunakan Raster Calculator di QGIS.
-      $$
-      \text{NDVI} = \frac{text{ Band 8 (NIR) - \text{Band 4 (Red)}}{\text{Band 8 (NIR)} + \text Band 4 (Red)}}
-      $$
+   $$\text{NDVI} = \frac{text{ Band 8 (NIR) - \text{Band 4 (Red)}}{\text{Band 8 (NIR)} + \text Band 4 (Red)}}$$
    ### 4. Deteksi Perubahan & Reklasifikasi
    Melakukan pengurangan nilai raster (NDVI 2026 - NDVI 2020) untuk memetakan pergeseran kerapatan vegetasi, lalu mengklasifikasinya ke dalam tiga zona operasional (Reclassify by Tale) gunanya untuk menghatung nilai statistik luas area secara kuantitatif.
                  
 ### 5. Hasil Kuantitatif & Kesimpulan Utama
-   | **Klasifikasi Perubahan NDVI (2020-2026)** | **Luas Area (Hektar)** | **Persentase (%)** | **Interpretasi Operasional** |
-   | :--- | :---: | ---: |
-   | Bukaan Lahan /Penurunan Vegetasi | 3,366.87 Ha | 36.12% | Perluasan lubang galian (pit) aktif dan pengupasan tanah pucuk |
-   | Tidak Ada Perubahan Signifikan / Stabil | 4,850.41 | 52.03% | Zona penyangga alami dan infrastruktur tambang yang sudah ada |
-   | Reklamasi / Peningkatan Vegetasi | 1,104.49 Ha | 11.85% | Keberhasilan penghijauan ulang pada area timbunan (waste dump) |
-   | Total Area Studi (AOI) | 9,321.78 Ha | 100% | Keseluruhan cakupan area studi kompleks tambang |
+   | Klasifikasi Perubahan NDVI (2020-2026) | Luas Area (Hektar) | Persentase (%) | Interpretasi Operasional |
+   | :--- | :---: | :---: | :--- |
+   | **Bukaan Lahan /Penurunan Vegetasi** | 3,366.87 Ha | 36.12% | Perluasan lubang galian (pit) aktif dan pengupasan tanah pucuk |
+   | **Tidak Ada Perubahan Signifikan / Stabil** | 4,850.41 | 52.03% | Zona penyangga alami dan infrastruktur tambang yang sudah ada |
+   | **Reklamasi / Peningkatan Vegetasi** | 1,104.49 Ha | 11.85% | Keberhasilan penghijauan ulang pada area timbunan (waste dump) |
+   | **Total Area Studi (AOI)** | 9,321.78 Ha | 100% | Keseluruhan cakupan area studi kompleks tambang |
 
 ## Temuan Utama:
 Analisis spektral multiwaktu membuktikan adanya pemulihan vegetasi terukur seluas 1,104,49 Ha (11.85%) yang terkonsentrasi pada area timbunan tanah penutup yang telah direhabilitasi di sektor timur (Maxwell Mine), menunjukkan berjalannya program reklamasi progresif secara berdampingan dengan aktivitas penambangan.
