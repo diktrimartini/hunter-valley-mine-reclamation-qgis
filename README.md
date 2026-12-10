@@ -14,5 +14,7 @@ Perangkat Lunak & Data: QGIS 3.44 | Copernicus Sentinel-2 L2A | OpenStreetMap
 3. Metodologi & Alur Kerja GIS
    1. Pra-pemrosesan & Esktraksi Are Studi (AOI): Membuat garis batas area yang akan menjadi area yang akan di anaisis di komplek pertambaangan beserta zona penyangga yang ada disekitarnya (AOI_Study_Boundary) serta memotong pita spektral (Clip) pada Band 4 Red dan Band 8 NIR di tahun 2020 dan 2026.
    2. Perhitungan Indeks Vegetasi (NDVI): Menghitung nlai Normalized Difference Vegetation Index (NDVI) di tahun 2020 dan 2026 menggunakan Raster Calculator di QGIS.
-   3.     
+         $$\text{NDVI} = \frac{text{ Band 8 (NIR) - \text{Band 4 (Red)}}{\text{Band 8 (NIR)} + \text Band 4 (Red)}}
+   3. Deteksi Perubahan & Reklasifikasi: Melakukan pengurangan nilai raster (NDVI 2026 - NDVI 2020) untuk memetakan pergeseran kerapatan vegetasi, lalu mengklasifikasinya ke dalam tiga zona operasional (Reclassify by Tale) gunanya untuk menghatung nilai statistik luas area secara kuantitatif.
+                 
 5. Hasil Kuantitatif & Kesimpulan Utama
