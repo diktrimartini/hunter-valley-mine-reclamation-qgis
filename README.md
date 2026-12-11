@@ -15,7 +15,7 @@
 This spatial analysis project was created to assess multi-temporal land cover changes—specifically comparing active mining expansion against successful post-mining vegetation recovery. Located within a coal mining complex covering an analyzed area of **9,321.78 Hectares** in the Hunter Valley region, New South Wales, Australia, this observation spans a 6-year period (September 2020 to September 2026).
 
 ### 2. Data Sources & Coordinate System
-* **Satellite Imagery:** Sentinel-2 Level-2A (*Surface Reflectance*, 10-meter spatial resolution) acquired on **16 September 2020** and **25 September 2026** (<10% cloud cover) via Copernicus Data Space Ecosystem [copernicus.eu](https://browser.dataspace.copernicus.eu/?zoom=13&lat=-32.3448&lng=150.88108&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX1%2FkpjaEPiYu4LJC6J1zLoGCfHH7g7n2ThZrW7dvaTxLmhXdKtxjiUsehANL8823oPY%2BCiOnyMqoDm7Y90FbScDThV2yKh5H2YJ6gp7S%2FX8%2F60b92wus%2B9V7&datasetId=S2_L2A_CDAS&fromTime=2020-09-16T00%3A00%3A00.000Z&toTime=2020-09-16T23%3A59%3A59.999Z&layerId=1_TRUE_COLOR&demSource3D=%22MAPZEN%22&cloudCoverage=10&dateMode=SINGLE&panel=layers).
+* **Satellite Imagery:** Sentinel-2 Level-2A (*Surface Reflectance*, 10-meter spatial resolution) acquired on **16 September 2020** and **20 September 2026** (<10% cloud cover) via Copernicus Data Space Ecosystem [copernicus.eu](https://browser.dataspace.copernicus.eu/?zoom=13&lat=-32.3448&lng=150.88108&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX1%2FkpjaEPiYu4LJC6J1zLoGCfHH7g7n2ThZrW7dvaTxLmhXdKtxjiUsehANL8823oPY%2BCiOnyMqoDm7Y90FbScDThV2yKh5H2YJ6gp7S%2FX8%2F60b92wus%2B9V7&datasetId=S2_L2A_CDAS&fromTime=2020-09-16T00%3A00%3A00.000Z&toTime=2020-09-16T23%3A59%3A59.999Z&layerId=1_TRUE_COLOR&demSource3D=%22MAPZEN%22&cloudCoverage=10&dateMode=SINGLE&panel=layers).
 * **Basemap:** OpenStreetMap (OSM).
 * **Coordinate Reference System (CRS):** WGS 84 / UTM Zone 56S (`EPSG:32756`).
 
@@ -41,7 +41,7 @@ Performed raster subtraction (`NDVI 2026 - NDVI 2020`) to map shifts in vegetati
 | **Land Clearing / Vegetation Loss** | 3,366.87 Ha | 36.12% | Active open-pit expansion and topsoil stripping |
 | **No Significant Change / Stable** | 4,850.41 Ha | 52.03% | Natural buffer zones and existing mine infrastructure |
 | **Reclamation / Vegetation Gain** | 1,104.49 Ha | 11.85% | Successful revegetation on overburden waste dumps |
-| **Total Study Area (AOI)** | **9,321.78 Ha** | **100%** | **Entire analyzed footprint of the mining complex** |
+| **Total Study Area (AOI)** | **9,321.78 Ha** | **100%** | **Total Analyzed Mining Area** |
 
 ### Key Findings
 Multi-temporal spectral analysis demonstrates measurable vegetation recovery covering **1,104.49 Ha (11.85%)**, concentrated along rehabilitated overburden waste dumps in the eastern sector (*Maxwell Mine*), indicating active progressive rehabilitation alongside ongoing mining operations.
@@ -58,7 +58,7 @@ Multi-temporal spectral analysis demonstrates measurable vegetation recovery cov
 Proyek analisis spasial ini dibuat untuk mengetahui perubahan tutupan lahan multi-waktu—khususnya perbandingan antara perluasan area bukaan tambang aktif dengan keberhasilan pemulihan vegetasi pascatambang. Berlokasi di kompleks pertambangan batu bara, luas area yang dianalisis yaitu **9.321,78 Hektar** yang berada di wilayah Hunter Valley, New South Wales, Australia. Periode pengamatan ini berada pada rentang 6 tahun (September 2020 hingga September 2026).
 
 ### 2. Sumber Data & Sistem Koordinat
-* **Citra Satelit:** Sentinel-2 Level-2A (*Surface Reflectance*, resolusi spasial 10 meter) yang diakuisisi pada tanggal **16 September 2020** dan **25 September 2026** (tutupan awan <10%) melalui Copernicus Data Space Ecosystem.
+* **Citra Satelit:** Sentinel-2 Level-2A (*Surface Reflectance*, resolusi spasial 10 meter) yang diakuisisi pada tanggal **16 September 2020** dan **20 September 2026** (tutupan awan <10%) melalui Copernicus Data Space Ecosystem.
 * **Peta Dasar:** OpenStreetMap (OSM).
 * **Sistem Referensi Koordinat (CRS):** WGS 84 / UTM Zone 56S (`EPSG:32756`).
 
@@ -84,7 +84,7 @@ Melakukan pengurangan nilai raster (`NDVI 2026 - NDVI 2020`) untuk memetakan per
 | **Bukaan Lahan / Penurunan Vegetasi** | 3.366,87 Ha | 36,12% | Perluasan lubang galian (*pit*) aktif dan pengupasan tanah pucuk |
 | **Tidak Ada Perubahan Signifikan / Stabil** | 4.850,41 Ha | 52,03% | Zona penyangga alami dan infrastruktur tambang yang sudah ada |
 | **Reklamasi / Peningkatan Vegetasi** | 1.104,49 Ha | 11,85% | Keberhasilan penghijauan ulang pada area timbunan (*waste dump*) |
-| **Total Area Studi (AOI)** | **9.321,78 Ha** | **100%** | **Keseluruhan cakupan area studi kompleks tambang** |
+| **Total Area Studi (AOI)** | **9.321,78 Ha** | **100%** | **Total Analisis Area Tambang** |
 
 ### Temuan Utama
 Analisis spektral multi-waktu membuktikan adanya pemulihan vegetasi terukur seluas **1.104,49 Ha (11,85%)** yang terkonsentrasi pada area timbunan tanah penutup yang telah direhabilitasi di sektor timur (*Maxwell Mine*), menunjukkan berjalannya program reklamasi progresif secara berdampingan dengan aktivitas penambangan.
@@ -92,6 +92,6 @@ Analisis spektral multi-waktu membuktikan adanya pemulihan vegetasi terukur selu
 </details>
 
 ---
-**Compiled by:** Dik Tri Martini | *Mine Geologist*
+**Compiled by:** Dik Tri Martini | Mine Geologist
 
 > **Note:** *This project was created as a practice exercise and as a learning portfolio for spatial analysis using QGIS.*
