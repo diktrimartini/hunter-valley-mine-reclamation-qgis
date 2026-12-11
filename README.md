@@ -15,7 +15,7 @@
 This spatial analysis project was created to assess multi-temporal land cover changes—specifically comparing active mining expansion against successful post-mining vegetation recovery. Located within a coal mining complex covering an analyzed area of **9,321.78 Hectares** in the Hunter Valley region, New South Wales, Australia, this observation spans a 6-year period (September 2020 to September 2026).
 
 ### 2. Data Sources & Coordinate System
-* **Satellite Imagery:** Sentinel-2 Level-2A (*Surface Reflectance*, 10-meter spatial resolution) acquired on **16 September 2020** and **25 September 2026** (<10% cloud cover) via Copernicus Data Space Ecosystem.
+* **Satellite Imagery:** Sentinel-2 Level-2A (*Surface Reflectance*, 10-meter spatial resolution) acquired on **16 September 2020** and **25 September 2026** (<10% cloud cover) via Copernicus Data Space Ecosystem [copernicus.eu](https://browser.dataspace.copernicus.eu/?zoom=13&lat=-32.3448&lng=150.88108&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX1%2FkpjaEPiYu4LJC6J1zLoGCfHH7g7n2ThZrW7dvaTxLmhXdKtxjiUsehANL8823oPY%2BCiOnyMqoDm7Y90FbScDThV2yKh5H2YJ6gp7S%2FX8%2F60b92wus%2B9V7&datasetId=S2_L2A_CDAS&fromTime=2020-09-16T00%3A00%3A00.000Z&toTime=2020-09-16T23%3A59%3A59.999Z&layerId=1_TRUE_COLOR&demSource3D=%22MAPZEN%22&cloudCoverage=10&dateMode=SINGLE&panel=layers).
 * **Basemap:** OpenStreetMap (OSM).
 * **Coordinate Reference System (CRS):** WGS 84 / UTM Zone 56S (`EPSG:32756`).
 
