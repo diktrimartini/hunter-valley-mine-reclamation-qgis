@@ -1,4 +1,4 @@
-# Post-Mining Reclamation & Vegetation Recovery Assessment (2020–2026)
+# Multi-Temporal NDVI Analysis of Post-Mining Reclamation & Vegetation (2020–2026)
 
 * **Study Area:** **Mt Arthur & Maxwell Coal Mining Complex, Hunter Valley, NSW, Australia**
 * **Software & Data:** **QGIS 3.44** | Copernicus Sentinel-2 L2A | OpenStreetMap
@@ -41,7 +41,7 @@ Performed raster subtraction (`NDVI 2026 - NDVI 2020`) to map shifts in vegetati
 | **Land Clearing / Vegetation Loss** | 3,366.87 Ha | 36.12% | Active open-pit expansion and topsoil stripping |
 | **No Significant Change / Stable** | 4,850.41 Ha | 52.03% | Natural buffer zones and existing mine infrastructure |
 | **Reclamation / Vegetation Gain** | 1,104.49 Ha | 11.85% | Successful revegetation on overburden waste dumps |
-| **Total Study Area (AOI)** | **9,321.78 Ha** | **100%** | **Total Analyzed Mining Area** |
+| **Total Study Area (AOI)** | **9,321.78 Ha** | **100%** | **Total analyzed mining area** |
 
 ### Key Findings
 Multi-temporal spectral analysis demonstrates measurable vegetation recovery covering **1,104.49 Ha (11.85%)**, concentrated along rehabilitated overburden waste dumps in the eastern sector (*Maxwell Mine*), indicating active progressive rehabilitation alongside ongoing mining operations.
