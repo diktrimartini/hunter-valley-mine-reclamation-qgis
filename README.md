@@ -1,6 +1,6 @@
 # Penilaian Reklamasi Pasca Tambang & Pemulihan Vegetasi (2020-2026)
 
-**Lokasi Studi:** **Komplek Pertambangan Batu Bara Mt Arthur & Maxwell, Hunter Valley, NSW, Australia**
+**Lokasi Studi:** **Komplek Pertambangan Batu Bara Mt Arthur & Maxwell, Hunter Valley, NSW, Australia**   
 **Perangkat Lunak & Data:** **QGIS 3.44** | Copernicus Sentinel-2 L2A | OpenStreetMap
 
 ![NDVI Map](Hunter%20Valley%20Reclamation.jpeg)
