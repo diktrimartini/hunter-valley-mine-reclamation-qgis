@@ -1,7 +1,7 @@
 # Penilaian Reklamasi Pasca Tambang & Pemulihan Vegetasi (2020-2026)
 
-Lokasi Studi: **Komplek Pertambangan Batu Bara Mt Arthur & Maxwell, Hunter Valley, NSW, Australia**
-Perangkat Lunak & Data: **QGIS 3.44** | Copernicus Sentinel-2 L2A | OpenStreetMap
+**Lokasi Studi:** **Komplek Pertambangan Batu Bara Mt Arthur & Maxwell, Hunter Valley, NSW, Australia**
+**Perangkat Lunak & Data:** **QGIS 3.44** | Copernicus Sentinel-2 L2A | OpenStreetMap
 
 ![NDVI Map](Hunter%20Valley%20Reclamation.jpeg)
 
@@ -20,7 +20,7 @@ Perangkat Lunak & Data: **QGIS 3.44** | Copernicus Sentinel-2 L2A | OpenStreetMa
    Menghitung nlai Normalized Difference Vegetation Index (NDVI) di tahun 2020 dan 2026 menggunakan Raster Calculator di QGIS.
    
    $$
-   \text{NDVI} = \frac{\text{Band 8 (NIR) - \text{Band 4 (Red)}}}{\text{Band 8 (NIR)} + \text {Band 4 (Red)}}
+   \text{NDVI} = \frac{\text{Band 8 (NIR)} - \text{Band 4 (Red)}}{\text{Band 8 (NIR)} + \text {Band 4 (Red)}}
    $$
    
    ### 3.4. Deteksi Perubahan & Reklasifikasi
