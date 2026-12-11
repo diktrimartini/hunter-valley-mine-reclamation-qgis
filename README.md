@@ -1,16 +1,16 @@
-# Penilaian Reklamasi Pascatambang & Pemulihan Vegetasi (2020-2026)
+# Penilaian Reklamasi Pasca Tambang & Pemulihan Vegetasi (2020-2026)
 
-Lokasi Studi: **Komplek Pertambangan Batu Bara Mt Arthur & Maxwell, Hunter Valley, NSQ, Australia**
+Lokasi Studi: **Komplek Pertambangan Batu Bara Mt Arthur & Maxwell, Hunter Valley, NSW, Australia**
 Perangkat Lunak & Data: **QGIS 3.44** | Copernicus Sentinel-2 L2A | OpenStreetMap
 
-![NDVI Map](Hunter%Valley%Reclamation.jpeg)
+![NDVI Map](Hunter%20Valley%20Reclamation.jpeg)
 
 ## 1. Ringkasan Proyek
-   Proyek analiss spasial ini dibuat untuk mengetahui perubahan tutupan lahan multi-waktu-khususnya perbandingan antara perluasan area bukaan tambang aktif dengan keberhasilan pemulihan vegetasi pasca tambang, pada kompleks pertambangan batubara seluas area yang di analisis yaitu 9.321,78 Hektar yang berada di wilayah Hunter Valley, New South Wales, Australia selama periode pengamatan 6 tahun (September 2020 hingga September 2026).
+   Proyek analiss spasial ini dibuat untuk mengetahui perubahan tutupan lahan multi-waktu-khususnya perbandingan antara perluasan area bukaan tambang aktif dengan keberhasilan pemulihan vegetasi pasca tambang. Berlokasi di kompleks pertambangan batubara, seluas area yang di analisis yaitu 9.321,78 Hektar yang berada di wilayah Hunter Valley, New South Wales, Australia. Periode pengamatan ini pada rentang 6 tahun (September 2020 hingga September 2026).
 
 ## 2. Sumber Data & Sistem Koordinate
    * **Citra Satelit:** Sentinel-2 Level-2A (Surface Reflectance, resolusi spasial 10 meter) yang diakuisisi pada tanggal 16 September 2020 dan 20 September 2026 (tutupan awan <10%) melalui Copernicus Data Space Ecosystem.
-   * **Peta Dasar:** OpenStreetMap (OSM)
+   * **Peta Dasar:** OpenStreetMap (OSM).
    * **Sistem Referensi Koordinat (CRS):** WGS 84 / UTM Zone 56S (EPSG:32756).
 
 ## 3. Metodologi & Alur Kerja GIS
@@ -20,8 +20,9 @@ Perangkat Lunak & Data: **QGIS 3.44** | Copernicus Sentinel-2 L2A | OpenStreetMa
    Menghitung nlai Normalized Difference Vegetation Index (NDVI) di tahun 2020 dan 2026 menggunakan Raster Calculator di QGIS.
    
    $$
-   \text{NDVI} = \frac{text{Band 8 (NIR) - \text{Band 4 (Red)}}}{\text{Band 8 (NIR)} + \text {Band 4 (Red)}}
+   \text{NDVI} = \frac{\text{Band 8 (NIR) - \text{Band 4 (Red)}}}{\text{Band 8 (NIR)} + \text {Band 4 (Red)}}
    $$
+   
    ### 3.4. Deteksi Perubahan & Reklasifikasi
    Melakukan pengurangan nilai raster (NDVI 2026 - NDVI 2020) untuk memetakan pergeseran kerapatan vegetasi, lalu mengklasifikasinya ke dalam tiga zona operasional (Reclassify by Tale) gunanya untuk menghatung nilai statistik luas area secara kuantitatif.
                  
